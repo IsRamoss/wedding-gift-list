@@ -212,7 +212,7 @@ const gifts = [
   { id: 88, title: "Conjunto de sobremesa", price: "R$ 32,46", image: "/img85.jpg" },
   { id: 89, title: "Lenço para a noiva não borrar a maquiagem", price: "R$ 30,00", image: "/img55.jpg" },
   { id: 90, title: "Rolo de macarrão caso o noivo não se comporte", price: "R$ 27,37", image: "/img56.jpg" },
-  { id: 91, title: "Auxílio para a noiva dormir", price: "R$ 20,00", image: "/img67git.jpg" },
+  { id: 91, title: "Auxílio para a noiva dormir", price: "R$ 20,00", image: "/img67.jpg" },
 ]
 
 export default function Home() {
